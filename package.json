@@ -1,0 +1,17 @@
+{
+  "name": "scriptminecraft",
+  "version": "1.0.0",
+  "description": "A script to minecraft to get diamonds",
+  "keywords": [
+    "minecraft",
+    "script",
+    "diamonds"
+  ],
+  "license": "ISC",
+  "author": "Guipaiter",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
